@@ -10,7 +10,7 @@
   --surface: rgba(18,18,24,0.85);
   --border: rgba(249,115,22,0.15);
   --text: #f0ebe4;
-  --muted: #6b5a48;
+  --muted: #c8beae;
 }
 
 * { box-sizing:border-box; margin:0; padding:0; }

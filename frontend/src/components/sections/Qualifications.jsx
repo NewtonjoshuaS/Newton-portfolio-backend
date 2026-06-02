@@ -125,7 +125,7 @@ export default function Qualifications() {
                       {item.period}
                     </span>
                   </div>
-                  <p style={{ fontWeight: 300, fontSize: '0.85rem', color: '#b5a89a', lineHeight: 1.7 }}>
+                  <p style={{ fontWeight: 300, fontSize: '0.85rem', color: '#e2dcd5', lineHeight: 1.7 }}>
                     {item.desc}
                   </p>
                 </div>

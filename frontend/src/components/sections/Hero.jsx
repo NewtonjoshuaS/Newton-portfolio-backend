@@ -52,7 +52,7 @@ export default function Hero() {
         </motion.p>
 
         <motion.p variants={item}
-          style={{ fontWeight:300, fontSize:'0.95rem', color:'#b5a89a', maxWidth:500, margin:'0 auto 2rem', lineHeight:1.75 }}>
+          style={{ fontWeight:300, fontSize:'0.95rem', color:'#f3efe9', maxWidth:500, margin:'0 auto 2rem', lineHeight:1.75 }}>
           I build sleek, performant applications and websites. I create educational tech content on YouTube and TikTok, sharing engineering insights with a growing developer community.
         </motion.p>
 
@@ -62,7 +62,7 @@ export default function Hero() {
             <motion.a key={i} href={s.href} target="_blank" rel="noopener noreferrer"
               whileHover={{ scale:1.08, y:-2 }}
               className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium glass transition-colors duration-200 hover:text-orange-400"
-              style={{ color:'#b5a89a' }}>
+              style={{ color:'#e2dcd5' }}>
               <span>{s.icon}</span> {s.name}
             </motion.a>
           ))}
@@ -80,7 +80,7 @@ export default function Hero() {
           {[['Apps','Built'], ['Videos','Created'], ['Followers','Growing'], ['Open Source','Contributor']].map(([v, l], i) => (
             <div key={i} className="glass rounded-xl p-3 text-center">
               <div style={{ fontFamily:'Space Mono', fontWeight:700, fontSize:'0.85rem', color:'#f97316' }}>{v}</div>
-              <div style={{ fontSize:'0.65rem', color:'#8c7b6c', marginTop:2, letterSpacing:'0.08em', textTransform:'uppercase' }}>{l}</div>
+              <div style={{ fontSize:'0.65rem', color:'#c8beae', marginTop:2, letterSpacing:'0.08em', textTransform:'uppercase' }}>{l}</div>
             </div>
           ))}
         </motion.div>

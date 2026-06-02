@@ -78,10 +78,10 @@ export default function Projects() {
                 <div className="flex items-center justify-between mb-3">
                   <span className="mono text-[10px] px-2 py-0.5 rounded-full"
                     style={{ background:`${p.accent}15`, color:p.accent, border:`1px solid ${p.accent}25` }}>{p.status}</span>
-                  {p.stars !== undefined && <span className="mono text-xs" style={{ color:'#8c7b6c' }}>★ {p.stars}</span>}
+                  {p.stars !== undefined && <span className="mono text-xs" style={{ color:'#c8beae' }}>★ {p.stars}</span>}
                 </div>
                 <h3 style={{ fontWeight:700, fontSize:'1rem', color:'#f0ebe4', marginBottom:8 }}>{p.title}</h3>
-                <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#b5a89a', lineHeight:1.65, flexGrow:1 }}>{p.desc}</p>
+                <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#e2dcd5', lineHeight:1.65, flexGrow:1 }}>{p.desc}</p>
                 <div className="flex flex-wrap gap-1.5 my-4">
                   {p.tags.map(t => (
                     <span key={t} className="mono text-[10px] px-2 py-0.5 rounded"
