@@ -45,7 +45,7 @@ export default function Contact() {
                 <span style={{ fontSize:'1.3rem' }}>{c.icon}</span>
                 <div>
                   <div className="section-label" style={{ fontSize:'0.6rem', marginBottom:2 }}>{c.label}</div>
-                  <div style={{ fontWeight:500, fontSize:'0.85rem', color:'#c4a882' }}>{c.val}</div>
+                  <div style={{ fontWeight:500, fontSize:'0.85rem', color:'#e5dacf' }}>{c.val}</div>
                 </div>
               </motion.a>
             ))}
@@ -59,7 +59,7 @@ export default function Contact() {
                   className="absolute inset-0 glass rounded-2xl flex flex-col items-center justify-center z-10 gap-3">
                   <span style={{ fontSize:'2.5rem' }}>🚀</span>
                   <p style={{ fontWeight:700, color:'#f97316' }}>Message Sent!</p>
-                  <p style={{ fontSize:'0.8rem', color:'#6b5a48' }}>I'll get back to you soon.</p>
+                  <p style={{ fontSize:'0.8rem', color:'#b5a89a' }}>I'll get back to you soon.</p>
                 </motion.div>
               )}
             </AnimatePresence>

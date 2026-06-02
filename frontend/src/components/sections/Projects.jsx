@@ -20,13 +20,6 @@ const featured = [
     accent:'#fb923c', status:'Live',
   },
   {
-    title:'Developer Portfolio',
-    desc:'A personal portfolio website showcasing projects, skills, and work — built with React, Vite, and Tailwind. Deployed on Vercel (frontend) and Render (backend).',
-    tags:['React','Vite','Tailwind','Vercel','Render'],
-    link:'#',
-    accent:'#fbbf24', status:'Deployed',
-  },
-  {
     title:'TikTok Dev Content',
     desc:'Short-form software engineering content on TikTok (@newtonjs.software.enginr) — quick coding tips, project walkthroughs, and developer life.',
     tags:['TikTok','Content', 'Coding Tips'],
@@ -40,12 +33,16 @@ export default function Projects() {
   const [ref, inView] = useInView({ triggerOnce:true, threshold:0.1 })
 
   useEffect(() => {
-    fetch(`https://api.github.com/users/${GITHUB_USER}/repos?sort=updated&per_page=3`)
+    fetch(`https://api.github.com/users/${GITHUB_USER}/repos?sort=updated&per_page=10`)
       .then(r => r.json())
       .then(data => {
         if (Array.isArray(data) && data.length > 0) {
           const accs = ['#f97316','#fb923c','#fbbf24']
-          const extra = data.map((r,i) => ({ title:r.name, desc:r.description||'GitHub repository', tags:(r.topics||[]).slice(0,4), link:r.html_url, accent:accs[i%3], status:'GitHub', stars:r.stargazers_count }))
+          const filtered = data.filter(r => {
+            const name = r.name.toLowerCase();
+            return !name.includes('portfolio') && !name.includes('witness');
+          }).slice(0, 3)
+          const extra = filtered.map((r,i) => ({ title:r.name, desc:r.description||'GitHub repository', tags:(r.topics||[]).slice(0,4), link:r.html_url, accent:accs[i%3], status:'GitHub', stars:r.stargazers_count }))
           setProjects([...featured, ...extra])
         }
       }).catch(()=>{})
@@ -81,10 +78,10 @@ export default function Projects() {
                 <div className="flex items-center justify-between mb-3">
                   <span className="mono text-[10px] px-2 py-0.5 rounded-full"
                     style={{ background:`${p.accent}15`, color:p.accent, border:`1px solid ${p.accent}25` }}>{p.status}</span>
-                  {p.stars !== undefined && <span className="mono text-xs" style={{ color:'#3a2e22' }}>★ {p.stars}</span>}
+                  {p.stars !== undefined && <span className="mono text-xs" style={{ color:'#8c7b6c' }}>★ {p.stars}</span>}
                 </div>
                 <h3 style={{ fontWeight:700, fontSize:'1rem', color:'#f0ebe4', marginBottom:8 }}>{p.title}</h3>
-                <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#6b5a48', lineHeight:1.65, flexGrow:1 }}>{p.desc}</p>
+                <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#b5a89a', lineHeight:1.65, flexGrow:1 }}>{p.desc}</p>
                 <div className="flex flex-wrap gap-1.5 my-4">
                   {p.tags.map(t => (
                     <span key={t} className="mono text-[10px] px-2 py-0.5 rounded"

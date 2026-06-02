@@ -18,10 +18,10 @@ export default function Footer() {
             { n:'LinkedIn', h:'https://www.linkedin.com/in/newton-joshua-184747307' },
           ].map(s => (
             <a key={s.n} href={s.h} target="_blank" rel="noopener noreferrer"
-              style={{ fontSize:'0.8rem', color:'#3a2e22' }} className="hover:text-orange-400 transition-colors">{s.n}</a>
+              style={{ fontSize:'0.8rem', color:'#8c7b6c' }} className="hover:text-orange-400 transition-colors">{s.n}</a>
           ))}
         </div>
-        <p className="mono" style={{ fontSize:'0.72rem', color:'#2a2018' }}>© 2026 Newton Joshua</p>
+        <p className="mono" style={{ fontSize:'0.72rem', color:'#736254' }}>© 2026 Newton Joshua</p>
       </div>
     </motion.footer>
   )

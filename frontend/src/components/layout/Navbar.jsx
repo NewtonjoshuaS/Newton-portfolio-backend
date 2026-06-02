@@ -34,7 +34,7 @@ export default function Navbar() {
         <div className="hidden md:flex items-center gap-7">
           {navItems.map(item => (
             <a key={item.name} href={item.href}
-              style={{ fontFamily:'Space Grotesk', fontSize:'0.875rem', fontWeight:500, color:'#6b5a48' }}
+              style={{ fontFamily:'Space Grotesk', fontSize:'0.875rem', fontWeight:500, color:'#b5a89a' }}
               className="hover:text-orange-400 transition-colors duration-200 relative group">
               {item.name}
               <span className="absolute -bottom-1 left-0 w-0 h-px bg-orange-400 group-hover:w-full transition-all duration-300" />
@@ -56,7 +56,7 @@ export default function Navbar() {
             <div className="px-6 py-4 flex flex-col gap-3">
               {navItems.map(item => (
                 <a key={item.name} href={item.href} onClick={() => setOpen(false)}
-                  style={{ color:'#6b5a48', fontSize:'0.875rem' }}
+                  style={{ color:'#b5a89a', fontSize:'0.875rem' }}
                   className="hover:text-orange-400 transition-colors py-1 border-b border-orange-900/20">{item.name}</a>
               ))}
               <a href="#contact" className="btn-primary px-5 py-2 rounded-lg text-sm text-center mt-1">Hire Me</a>

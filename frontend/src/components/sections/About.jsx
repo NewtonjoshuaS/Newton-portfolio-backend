@@ -26,7 +26,7 @@ export default function About() {
           <h2 style={{ fontFamily:'Space Grotesk', fontWeight:700, fontSize:'clamp(1.8rem,4vw,3rem)', letterSpacing:'-0.02em', color:'#f0ebe4' }} className="mb-5">
             Building the web,<br /><span className="gradient-text">one app at a time.</span>
           </h2>
-          <p style={{ fontWeight:300, fontSize:'0.95rem', color:'#6b5a48', maxWidth:520, lineHeight:1.8 }}>
+          <p style={{ fontWeight:300, fontSize:'0.95rem', color:'#b5a89a', maxWidth:520, lineHeight:1.8 }}>
             I'm a Software Developer specializing in apps and websites, with a growing presence as a tech educator. 
             I build with passion and ship with purpose — whether it's a full-stack platform or a helpful coding tutorial.
           </p>
@@ -45,7 +45,7 @@ export default function About() {
                 <span style={{ fontSize:'1.5rem', flexShrink:0, marginTop:2 }}>{t.icon}</span>
                 <div>
                   <div style={{ fontWeight:700, fontSize:'0.9rem', color:'#f0ebe4', marginBottom:4 }}>{t.title}</div>
-                  <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#6b5a48', lineHeight:1.65 }}>{t.desc}</p>
+                  <p style={{ fontWeight:300, fontSize:'0.82rem', color:'#b5a89a', lineHeight:1.65 }}>{t.desc}</p>
                 </div>
               </motion.div>
             ))}
