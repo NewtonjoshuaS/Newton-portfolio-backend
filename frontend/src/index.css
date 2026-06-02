@@ -1,0 +1,97 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  --accent: #f97316;
+  --accent2: #fb923c;
+  --accent3: #fbbf24;
+  --bg: #0c0c0f;
+  --surface: rgba(18,18,24,0.85);
+  --border: rgba(249,115,22,0.15);
+  --text: #f0ebe4;
+  --muted: #6b5a48;
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:'Space Grotesk', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* Scanline effect */
+body::after {
+  content:'';
+  position:fixed;
+  inset:0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(249,115,22,0.015) 2px, rgba(249,115,22,0.015) 4px);
+  pointer-events:none;
+  z-index:9999;
+}
+
+::-webkit-scrollbar { width:5px; }
+::-webkit-scrollbar-track { background:var(--bg); }
+::-webkit-scrollbar-thumb { background:var(--accent); border-radius:10px; }
+::selection { background:rgba(249,115,22,0.25); }
+
+.glass {
+  background: rgba(18,14,10,0.75);
+  backdrop-filter:blur(16px);
+  border: 1px solid rgba(249,115,22,0.12);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #f97316, #fb923c, #fbbf24);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+
+.mono { font-family:'Space Mono', monospace; }
+
+.section-label {
+  font-family:'Space Mono', monospace;
+  font-size:0.7rem;
+  letter-spacing:0.18em;
+  color:var(--accent);
+  text-transform:uppercase;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #f97316, #ea580c);
+  color:#fff;
+  font-weight:700;
+  transition:all 0.3s cubic-bezier(0.34,1.56,0.64,1);
+}
+.btn-primary:hover { transform:translateY(-2px); box-shadow:0 12px 30px rgba(249,115,22,0.45); }
+
+.btn-outline {
+  border:1px solid rgba(249,115,22,0.35);
+  color:var(--accent2);
+  font-weight:600;
+  transition:all 0.3s ease;
+}
+.btn-outline:hover { background:rgba(249,115,22,0.1); border-color:var(--accent); }
+
+.card-hover {
+  transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.35s ease;
+}
+.card-hover:hover { transform:translateY(-10px); box-shadow:0 20px 50px rgba(249,115,22,0.12); }
+
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+.cursor { animation:blink 1s step-end infinite; color:var(--accent); }
+
+.field-input {
+  background:rgba(249,115,22,0.04);
+  border:1px solid rgba(249,115,22,0.18);
+  color:var(--text);
+  transition:all 0.3s ease;
+}
+.field-input:focus { border-color:var(--accent); background:rgba(249,115,22,0.08); box-shadow:0 0 0 3px rgba(249,115,22,0.1); outline:none; }
+.field-input::placeholder { color:#3a2e22; }
+
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-20px)} }
